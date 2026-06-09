@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs - Password Generator</title>
+        <link rel="stylesheet" href="style.css">
+      <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="generator-card">
+        <header class="header">
+            <h2>Password Generator</h2>
+            <p>DecodeLabs Interactive Milestone</p>
+        </header>
+
+        <section class="output-container" id="output-wrapper">
+            <output id="password-display" class="placeholder">Click Generate Below...</output>
+            <button class="copy-btn" id="copy-btn" title="Copy to Clipboard">
+                <i class="fa-regular fa-copy"></i>
+            </button>
+        </section>
+
+        <section class="strength-meter">
+            <div class="strength-bar-wrapper">
+                <div class="strength-bar" id="strength-bar"></div>
+            </div>
+            <div class="strength-text" id="strength-text">Strength: None</div>
+        </section>
+
+        <section class="setting-group">
+            <div class="setting-label">
+                <span>Password Length</span>
+                <span class="length-val" id="length-val">12</span>
+            </div>
+            <input type="range" id="password-length" min="6" max="30" value="12">
+        </section>
+
+        <section class="checkbox-container">
+            <legend class="sr-only">Character options</legend>
+            <label class="checkbox-label">
+                <input type="checkbox" id="include-uppercase" checked>
+                <span>ABC Uppercase</span>
+            </label>
+            <label class="checkbox-label">
+                <input type="checkbox" id="include-lowercase" checked>
+                <span>abc Lowercase</span>
+            </label>
+            <label class="checkbox-label">
+                <input type="checkbox" id="include-numbers">
+                <span>123 Numbers</span>
+            </label>
+            <label class="checkbox-label">
+                <input type="checkbox" id="include-symbols">
+                <span>#$& Symbols</span>
+            </label>
+        </section>
+
+        <button class="generate-btn" id="generate-btn">
+            <i class="fa-solid fa-key"></i> Generate Password
+        </button>
+    </main>
+
+    <aside class="toast" id="toast-alert" role="status" aria-live="polite">Password copied to clipboard!</aside>
+
+   
+</body>
+</html>
